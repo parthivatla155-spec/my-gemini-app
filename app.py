@@ -1,6 +1,6 @@
 import streamlit as st
 import google.generativeai as genai
-api_key=st.secretes["GEMINI_API_KEY"]
+api_key=st.secrets["GEMINI_API_KEY"]
 genai.configure(api_key=api_key)
 st.title("My Secure Gemini App")
 user_input=st.text_input("Ask Gemini anything:")
